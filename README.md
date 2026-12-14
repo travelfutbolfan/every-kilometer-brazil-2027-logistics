@@ -1,4 +1,4 @@
-# Brazil 2027 Travel Logistics
+# Every Kilometer to the Final: Brazil 2027 Travel Logistics
 
 Getting to the Women's World Cup in Brazil: nonstop flights from the US, domestic routes between the eight host cities, and layover hubs across Latin America.
 
